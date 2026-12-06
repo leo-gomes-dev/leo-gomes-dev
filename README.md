@@ -12,9 +12,41 @@ I develop web applications and teach programming, focusing on practical and mode
 
 ### 🛠️ Tech Stack
 
+**💻 Linguagens**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nestjs,nodejs,prisma,postgres,mysql,mongodb,html,css,python" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css" />
+</p>
+
+**⚛️ Frontend & Mobile**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,reactnative" />
+</p>
+
+**⚙️ Backend & ORM**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,prisma,drizzle" />
   <img src="https://cdn.simpleicons.org/typeorm/FE0803" width="48" height="48" alt="TypeORM" />
+</p>
+
+**🗄️ Banco de Dados & SQL**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite" />
+</p>
+
+**🐳 DevOps & CI/CD**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github" />
+</p>
+
+**🤖 Inteligência Artificial**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=openai,python" />
+</p>
+
+**🔌 API & Documentação**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postman,swagger" />
+  <img src="https://cdn.simpleicons.org/insomnia/5849BE" width="48" height="48" alt="Insomnia" />
 </p>
 
 ---
