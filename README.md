@@ -47,7 +47,8 @@ I develop web applications and teach programming, focusing on practical software
 **API & Development Tools**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=postman,swagger" alt="Postman and Swagger" />
+  <img src="https://cdn.simpleicons.org/postman/FF6C37" width="48" height="48" alt="Postman" />
+  <img src="https://cdn.simpleicons.org/swagger/85EA2D" width="48" height="48" alt="Swagger" />
   <img src="https://cdn.simpleicons.org/insomnia/5849BE" width="48" height="48" alt="Insomnia" />
 </p>
 
