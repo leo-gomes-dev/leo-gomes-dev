@@ -27,7 +27,7 @@ I develop web applications and teach programming, focusing on practical software
 **Backend & ORM**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,prisma" alt="Node.js, NestJS and Prisma" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,prisma" alt="Node.js, Express, NestJS and Prisma" />
   <img src="https://cdn.simpleicons.org/drizzle/C5F74F" width="48" height="48" alt="Drizzle ORM" />
   <img src="https://cdn.simpleicons.org/typeorm/FE0803" width="48" height="48" alt="TypeORM" />
 </p>
