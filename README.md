@@ -36,6 +36,7 @@ I develop web applications and teach programming, focusing on practical software
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite" alt="PostgreSQL, MySQL, MongoDB and SQLite" />
+  <img src="https://cdn.simpleicons.org/firebase/FFCA28" width="48" height="48" alt="Firebase" />
 </p>
 
 **DevOps & CI/CD**
