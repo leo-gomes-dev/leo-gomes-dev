@@ -83,17 +83,16 @@ I develop web applications and teach programming, focusing on practical software
 |---|---|---|
 | Tarefas | [View](https://board-tarefa.vercel.app/) | [GitHub](https://github.com/leo-gomes-dev/boardTarefa) |
 | Pneuma | [View](https://pneuma.leogomesdev.com/) | [GitHub](https://github.com/leo-gomes-dev/frases) |
-| Combustível | [View](https://combustivel.leogomesdev.com/) | [GitHub](https://github.com/leo-gomes-dev/calcGasolinaEtanol) |
+| Gasolina | [View](https://calc-gasolina-etanol.vercel.app/) | [GitHub](https://github.com/leo-gomes-dev/calcGasolinaEtanol) |
 | Criptomoedas | [View](https://criptomoedas-omega.vercel.app/) | [GitHub](https://github.com/leo-gomes-dev/api-criptomoedas) |
-| Pomodoro | [View](https://fluxo.leogomesdev.com/) | [GitHub](https://github.com/leo-gomes-dev/chronos) |
-| Prime | [View](https://prime.leogomesdev.com/) | [GitHub](https://github.com/leo-gomes-dev/filmes) |
+| API | [View](https://leo-api-git.vercel.app/) | [GitHub](https://github.com/leo-gomes-dev/api-github-repo) |
+| Houses | [View](https://houses-silk.vercel.app/) | [GitHub](https://github.com/leo-gomes-dev/houses) |
 | Template Restaurante | [View](https://restaurante-rho-orcin.vercel.app/) | [GitHub](https://github.com/leo-gomes-dev/restaurante-leogom) |
 | Validador de CPF | [View](https://gerador-cpf-zeta.vercel.app/) | [GitHub](https://github.com/leo-gomes-dev/gerador-cpf) |
 | Dev Flix | [View](https://leo-gomes-dev.github.io/dev-flix/#/) | [GitHub](https://github.com/leo-gomes-dev/dev-flix) |
 | React Todo List | [View](https://leo-gomes-dev.github.io/react-todo-list/) | [GitHub](https://github.com/leo-gomes-dev/react-todo-list) |
 | React Type Name | [View](https://leo-gomes-dev.github.io/react-type_name) | [GitHub](https://github.com/leo-gomes-dev/react-type_name) |
 | Roleta Sorteio | [View](https://leo-gomes-dev.github.io/roleta-sorteio) | [GitHub](https://github.com/leo-gomes-dev/roleta-sorteio) |
-
 ---
 
 ## Support My Work
