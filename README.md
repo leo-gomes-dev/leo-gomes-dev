@@ -79,20 +79,77 @@ I develop web applications and teach programming, focusing on practical software
 
 ## Featured Projects
 
-| Project | Live Demo | Repository |
-|---|---|---|
-| Tarefas | [View](https://board-tarefa.vercel.app/) | [GitHub](https://github.com/leo-gomes-dev/boardTarefa) |
-| Pneuma | [View](https://pneuma.leogomesdev.com/) | [GitHub](https://github.com/leo-gomes-dev/frases) |
-| Gasolina | [View](https://calc-gasolina-etanol.vercel.app/) | [GitHub](https://github.com/leo-gomes-dev/calcGasolinaEtanol) |
-| Criptomoedas | [View](https://criptomoedas-omega.vercel.app/) | [GitHub](https://github.com/leo-gomes-dev/api-criptomoedas) |
-| API | [View](https://leo-api-git.vercel.app/) | [GitHub](https://github.com/leo-gomes-dev/api-github-repo) |
-| Houses | [View](https://houses-silk.vercel.app/) | [GitHub](https://github.com/leo-gomes-dev/houses) |
-| Template Restaurante | [View](https://restaurante-rho-orcin.vercel.app/) | [GitHub](https://github.com/leo-gomes-dev/restaurante-leogom) |
-| Validador de CPF | [View](https://gerador-cpf-zeta.vercel.app/) | [GitHub](https://github.com/leo-gomes-dev/gerador-cpf) |
-| Dev Flix | [View](https://leo-gomes-dev.github.io/dev-flix/#/) | [GitHub](https://github.com/leo-gomes-dev/dev-flix) |
-| React Todo List | [View](https://leo-gomes-dev.github.io/react-todo-list/) | [GitHub](https://github.com/leo-gomes-dev/react-todo-list) |
-| React Type Name | [View](https://leo-gomes-dev.github.io/react-type_name) | [GitHub](https://github.com/leo-gomes-dev/react-type_name) |
-| Roleta Sorteio | [View](https://leo-gomes-dev.github.io/roleta-sorteio) | [GitHub](https://github.com/leo-gomes-dev/roleta-sorteio) |
+<table>
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Live Demo</th>
+      <th>Repository</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Tarefas</td>
+      <td><a href="https://board-tarefa.vercel.app/" target="_blank" rel="noopener noreferrer">View</a></td>
+      <td><a href="https://github.com/leo-gomes-dev/boardTarefa" target="_blank" rel="noopener noreferrer">GitHub</a></td>
+    </tr>
+    <tr>
+      <td>Pneuma</td>
+      <td><a href="https://frases-theta.vercel.app/" target="_blank" rel="noopener noreferrer">View</a></td>
+      <td><a href="https://github.com/leo-gomes-dev/frases" target="_blank" rel="noopener noreferrer">GitHub</a></td>
+    </tr>
+    <tr>
+      <td>Gasolina</td>
+      <td><a href="https://calc-gasolina-etanol.vercel.app/" target="_blank" rel="noopener noreferrer">View</a></td>
+      <td><a href="https://github.com/leo-gomes-dev/calcGasolinaEtanol" target="_blank" rel="noopener noreferrer">GitHub</a></td>
+    </tr>
+    <tr>
+      <td>Criptomoedas</td>
+      <td><a href="https://criptomoedas-omega.vercel.app/" target="_blank" rel="noopener noreferrer">View</a></td>
+      <td><a href="https://github.com/leo-gomes-dev/api-criptomoedas" target="_blank" rel="noopener noreferrer">GitHub</a></td>
+    </tr>
+    <tr>
+      <td>API</td>
+      <td><a href="https://leo-api-git.vercel.app/" target="_blank" rel="noopener noreferrer">View</a></td>
+      <td><a href="https://github.com/leo-gomes-dev/api-github-repo" target="_blank" rel="noopener noreferrer">GitHub</a></td>
+    </tr>
+    <tr>
+      <td>Houses</td>
+      <td><a href="https://houses-silk.vercel.app/" target="_blank" rel="noopener noreferrer">View</a></td>
+      <td><a href="https://github.com/leo-gomes-dev/houses" target="_blank" rel="noopener noreferrer">GitHub</a></td>
+    </tr>
+    <tr>
+      <td>Template Restaurante</td>
+      <td><a href="https://restaurante-rho-orcin.vercel.app/" target="_blank" rel="noopener noreferrer">View</a></td>
+      <td><a href="https://github.com/leo-gomes-dev/restaurante-leogom" target="_blank" rel="noopener noreferrer">GitHub</a></td>
+    </tr>
+    <tr>
+      <td>Validador de CPF</td>
+      <td><a href="https://gerador-cpf-zeta.vercel.app/" target="_blank" rel="noopener noreferrer">View</a></td>
+      <td><a href="https://github.com/leo-gomes-dev/gerador-cpf" target="_blank" rel="noopener noreferrer">GitHub</a></td>
+    </tr>
+    <tr>
+      <td>Dev Flix</td>
+      <td><a href="https://leo-gomes-dev.github.io/dev-flix/#/" target="_blank" rel="noopener noreferrer">View</a></td>
+      <td><a href="https://github.com/leo-gomes-dev/dev-flix" target="_blank" rel="noopener noreferrer">GitHub</a></td>
+    </tr>
+    <tr>
+      <td>React Todo List</td>
+      <td><a href="https://leo-gomes-dev.github.io/react-todo-list/" target="_blank" rel="noopener noreferrer">View</a></td>
+      <td><a href="https://github.com/leo-gomes-dev/react-todo-list" target="_blank" rel="noopener noreferrer">GitHub</a></td>
+    </tr>
+    <tr>
+      <td>React Type Name</td>
+      <td><a href="https://leo-gomes-dev.github.io/react-type_name" target="_blank" rel="noopener noreferrer">View</a></td>
+      <td><a href="https://github.com/leo-gomes-dev/react-type_name" target="_blank" rel="noopener noreferrer">GitHub</a></td>
+    </tr>
+    <tr>
+      <td>Roleta Sorteio</td>
+      <td><a href="https://leo-gomes-dev.github.io/roleta-sorteio" target="_blank" rel="noopener noreferrer">View</a></td>
+      <td><a href="https://github.com/leo-gomes-dev/roleta-sorteio" target="_blank" rel="noopener noreferrer">GitHub</a></td>
+    </tr>
+  </tbody>
+</table>
 ---
 
 ## Support My Work
