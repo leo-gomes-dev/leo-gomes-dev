@@ -151,8 +151,6 @@ I develop web applications and teach programming, focusing on practical software
   </tbody>
 </table>
 
----
-
 ## Support My Work
 
 If you find my projects useful, consider supporting my work.
