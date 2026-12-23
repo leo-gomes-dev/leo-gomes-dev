@@ -150,6 +150,7 @@ I develop web applications and teach programming, focusing on practical software
     </tr>
   </tbody>
 </table>
+
 ---
 
 ## Support My Work
