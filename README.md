@@ -55,7 +55,7 @@ I develop web applications and teach programming, focusing on practical software
 
 ---
 
-## Connect with Me
+## Connect With Me
 
 <p align="left">
   <a href="https://leogomesdev.com">
